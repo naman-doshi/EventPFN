@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "eventpfn"
+version = "2.0.0"
+description = "EventPFN-V2: Amortised In-Context Forecast Combination over Timed Claims"
+requires-python = ">=3.10"
+dependencies = [
+    "torch>=2.5",
+    "numpy>=1.26",
+    "scipy>=1.11",
+]
+
+[project.optional-dependencies]
+fast = ["numba>=0.59"]
+real-prior = ["holidays>=0.40"]
+
+[tool.setuptools.packages.find]
+include = ["eventpfn*"]

@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+runs/
+*.egg-info/
+dist/
+build/
+# Keep large .pt weights out of regular git commits (host via Hugging Face Hub / GitHub Releases / Zenodo)
+checkpoints/*.pt

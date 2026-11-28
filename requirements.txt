@@ -1,0 +1,6 @@
+torch>=2.5
+numpy>=1.26
+scipy>=1.11
+# Optional speedups & real-series holiday calendars:
+# numba>=0.59
+# holidays>=0.40
